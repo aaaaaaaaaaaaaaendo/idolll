@@ -5,6 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>endo // archive</title>
 <style>
+ .glitch-sub {
+  position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.88); color: #fff;
+  font-size: 13px; font-weight: 700; letter-spacing: 0.14em;
+  padding: 4px 12px; border: 1px solid #444;
+  text-shadow: 2px 0 #800000, -2px 0 #004d4d;
+  animation: glitch-skew 2.5s infinite linear alternate-reverse;
+}
+@keyframes glitch-skew {
+  0%, 90% { transform: translateX(-50%) skew(0deg); }
+  92% { transform: translateX(-48%) skew(12deg); }
+  94% { transform: translateX(-52%) skew(-10deg); }
+  96% { transform: translateX(-50%) skew(4deg); }
+}
+
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     min-height: 100svh;
@@ -167,9 +182,9 @@
   </div>
 
   <div class="banner-box">
-    <img src="pic2.jpg" alt="destroy">
-    <div class="banner-sub">And would you do anything for me?</div>
-  </div>
+  <img src="banner.gif" alt="gif">
+  <div class="glitch-sub">idollllllize nothing</div>
+</div>
 
   <div class="links">
     <a href="https://t.me" target="_blank" class="link-btn">
