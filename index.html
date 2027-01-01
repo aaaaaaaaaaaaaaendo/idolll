@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>endo // archive</title>
+<title>// tape_09</title>
 <style>
  .glitch-sub {
   position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);
@@ -167,37 +167,38 @@
   <source src="track.mp3" type="audio/mpeg">
 </audio>
 
+<!-- 2. Замени весь блок <div class="card">...</div> на этот: -->
 <div class="card">
   <div class="top-bar">
-    <span>REC ● 00:00:00</span>
-    <span>23.09 // ARCHIVE</span>
+    <span>idollidolllidoll..l.</span>
   </div>
 
   <div class="profile-head">
     <img src="ava.jpg" alt="ava" class="avatar">
     <div class="info">
-      <h1>endo</h1>
-      <p>witchcraft, love chants, whisper in my ear 🗡️</p>
+      <h1 style="font-size: 20px; line-height: 1.2;">icl ima dbl vision</h1>
+      <p>199</p>
     </div>
   </div>
 
   <div class="banner-box">
-  <img src="banner.gif.gif" alt="gif">
-  <div class="glitch-sub">idollllllize nothing</div>
-</div>
+    <img src="banner.gif" alt="gif">
+    <div class="glitch-sub">idollllllize nothing</div>
+  </div>
 
   <div class="links">
     <a href="https://t.me" target="_blank" class="link-btn">
       <span>> TELEGRAM // DM</span>
-      <span>[OPEN]</span>
     </a>
-    <a href="https://t.me" target="_blank" class="link-btn">
-      <span>> RESELL / WEB CARDS</span>
-      <span>[LINK]</span>
+
+    <!-- Кнопка Discord: при нажатии копирует твой ник в буфер обмена -->
+    <a href="javascript:void(0)" onclick="var el=this.querySelector('.ds-tag'); navigator.clipboard.writeText('ТВОЙ_НИК_ДИСКОРД'); el.textContent='[COPIED!]'; setTimeout(function(){el.textContent='[USER]'},2000);" class="link-btn">
+      <span>> DISCORD // ТВОЙ_НИК_ДИСКОРД</span>
     </a>
-    <a href="https://github.com" target="_blank" class="link-btn">
-      <span>> GITHUB</span>
-      <span>[CODE]</span>
+
+    <!-- Нишевая VHS-ссылка на архив старых видеокассет -->
+    <a href="https://archive.org" target="_blank" class="link-btn">
+      <span>> VHS VAULT // LOST TAPES</span>
     </a>
   </div>
 
