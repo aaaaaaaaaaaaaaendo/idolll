@@ -130,15 +130,24 @@
     margin-bottom: 20px;
   }
     .link-btn {
-    display: flex; justify-content: center; align-items: center;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 12px;
     padding: 12px 14px;
-    background: #0d0d0d; border: 1px solid #2b2b2b;
-    color: #d4d4d4; text-decoration: none; font-size: 13px;
-    transition: 0.15s; text-align: center;
+    background: #0d0d0d;
+    border: 1px solid #2b2b2b;
+    color: #d4d4d4;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.15s;
   }
-  }
+  .link-btn span:first-child { text-align: right; }
+  .link-btn span:last-child { text-align: left; }
   .link-btn:hover {
-    background: #e2e2e2; color: #050505; border-color: #fff;
+    background: #e2e2e2;
+    color: #050505;
+    border-color: #fff;
   }
 
   /* Плеер внизу */
@@ -185,19 +194,23 @@
     <img src="banner.gif.gif" alt="gif">
   </div>
  
-  <div class="links">
+    <div class="links">
     <a href="https://t.me" target="_blank" class="link-btn">
-      <span>TELEGRAM || DM</span>
+      <span>TELEGRAM</span>
+      <span>||</span>
+      <span>DM</span>
     </a>
 
-    <!-- Кнопка Discord: при нажатии копирует твой ник в буфер обмена -->
-    <a href="javascript:void(0)" onclick="var sp=this.querySelector('span'); navigator.clipboard.writeText('ТВОЙ_НИК_ДИСКОРД'); sp.textContent='> DISCORD // COPIED!'; setTimeout(function(){sp.textContent='> DISCORD // ТВОЙ_НИК_ДИСКОРД'},2000);" class="link-btn">
-  <span>DISCORD || ТВОЙ_НИК_ДИСКОРД</span>
-</a>
+    <a href="javascript:void(0)" onclick="var sp=this.querySelector('.ds-name'); navigator.clipboard.writeText('ТВОЙ_НИК_ДИСКОРД'); sp.textContent='COPIED!'; setTimeout(function(){sp.textContent='ТВОЙ_НИК_ДИСКОРД'},2000);" class="link-btn">
+      <span>DISCORD</span>
+      <span>||</span>
+      <span class="ds-name">ТВОЙ_НИК_ДИСКОРД</span>
+    </a>
 
-    <!-- Нишевая VHS-ссылка на архив старых видеокассет -->
     <a href="https://archive.org" target="_blank" class="link-btn">
-      <span>> VHS VAULT || LOST TAPES</span>
+      <span>VHS VAULT</span>
+      <span>||</span>
+      <span>LOST TAPES</span>
     </a>
   </div>
 
